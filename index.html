@@ -316,6 +316,29 @@ footer b span{color:var(--orange)}
 .period-banner{margin-top:22px;background:linear-gradient(125deg,#001e7a,#0a7bff);color:#fff;border-radius:18px;padding:20px 22px;font-size:16px;line-height:1.65}
 .period-banner b{color:#ffb35c}
 .join-hero{border:2px solid var(--orange)}
+/* ===== Struktur kepanitiaan ===== */
+.struktur-card{margin-bottom:18px}
+.struktur-card .micro{color:var(--orange)}
+.struktur-card h3{margin:8px 0 8px;font-size:22px;letter-spacing:-.01em;line-height:1.3}
+.struktur-card>p{font-size:15px;color:var(--slate)}
+.inti-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+.inti-item{background:#f2f6fd;border:1px solid var(--line);border-radius:16px;padding:17px 18px}
+.inti-item .role{display:block;font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--blue)}
+.inti-item .name{display:block;margin-top:6px;font-size:18px;font-weight:800;line-height:1.35;color:var(--navy)}
+.inti-item.ketua{background:linear-gradient(125deg,#001e7a,#0a7bff);border-color:transparent}
+.inti-item.ketua .role{color:#ffb35c}
+.inti-item.ketua .name{color:#fff;font-size:20px}
+.seksi-head{margin:24px 0 0;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--slate)}
+.seksi-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:13px}
+.seksi-item{border:1px solid var(--line);border-radius:16px;padding:16px 18px;background:#fff}
+.seksi-item .role{display:flex;align-items:center;gap:9px;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#b45500}
+.seksi-item .role::before{content:"";flex:none;width:9px;height:9px;border-radius:50%;background:var(--orange)}
+.seksi-item ul{list-style:none;margin:11px 0 0;padding:0;display:grid;gap:5px}
+.seksi-item li{font-size:16px;font-weight:700;line-height:1.5;color:#26355c}
+.struktur-note{margin:20px 0 0;padding:15px 17px;border-radius:16px;background:var(--orange-soft);border:1px solid #ffd9ad;font-size:15px;line-height:1.65;color:#5b3a10}
+@media (max-width:640px){
+  .inti-grid,.seksi-grid{grid-template-columns:1fr}
+}
 /* ===== Kontak panitia ===== */
 .contact-card{margin-top:26px;background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:26px 28px;box-shadow:var(--shadow)}
 .contact-card .micro{color:var(--orange)}
@@ -465,7 +488,7 @@ footer b span{color:var(--orange)}
     </button>
     <button type="button" data-goto="panitia">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 20c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><circle cx="17" cy="9" r="2.6"/><path d="M16.5 15.2c2.2.3 3.6 1.9 4 4.3"/></svg>
-      <span><b>Panitia</b><small>Bergabung &amp; urutan fokus</small></span>
+      <span><b>Panitia</b><small>Struktur kepanitiaan &amp; kontak</small></span>
     </button>
     <button type="button" data-goto="data">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
@@ -554,8 +577,8 @@ footer b span{color:var(--orange)}
         </div>
         <div class="contact-person">
           <span class="contact-avatar orange" aria-hidden="true">I</span>
-          <span class="who"><b>Bp. Indra</b><small>Panitia Persiapan Pemilihan</small><span class="num">0812 9646 9173</span></span>
-          <a class="btn-wa" href="https://wa.me/6281296469173" target="_blank" rel="noopener" aria-label="Hubungi Bp. Indra, Panitia Persiapan Pemilihan, melalui WhatsApp"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.04 2C6.56 2 2.1 6.45 2.1 11.93c0 1.75.46 3.47 1.33 4.98L2 22l5.22-1.37a9.9 9.9 0 0 0 4.82 1.23h.01c5.48 0 9.93-4.45 9.93-9.93C21.98 6.45 17.52 2 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.37c0-4.53 3.69-8.22 8.23-8.22a8.2 8.2 0 0 1 8.22 8.22c0 4.54-3.69 8.23-8.2 8.23"/></svg>WhatsApp</a>
+          <span class="who"><b>Bp. Indra</b><small>Seksi Pendaftaran</small><span class="num">0812 9646 9173</span></span>
+          <a class="btn-wa" href="https://wa.me/6281296469173" target="_blank" rel="noopener" aria-label="Hubungi Bp. Indra, Seksi Pendaftaran Panitia Pemilihan, melalui WhatsApp"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.04 2C6.56 2 2.1 6.45 2.1 11.93c0 1.75.46 3.47 1.33 4.98L2 22l5.22-1.37a9.9 9.9 0 0 0 4.82 1.23h.01c5.48 0 9.93-4.45 9.93-9.93C21.98 6.45 17.52 2 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.37c0-4.53 3.69-8.22 8.23-8.22a8.2 8.2 0 0 1 8.22 8.22c0 4.54-3.69 8.23-8.2 8.23"/></svg>WhatsApp</a>
         </div>
       </div>
       <p class="contact-note">Berkas yang diserahkan: fotokopi KTP, fotokopi KK, fotokopi ijazah terakhir, dan pas foto terbaru. Pencalonan bersifat sukarela — tidak ada saling tunjuk dan tidak ada paksaan.</p>
@@ -613,7 +636,7 @@ footer b span{color:var(--orange)}
       </button>
       <button type="button" data-goto="panitia">
         <span class="tile-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 20c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><circle cx="17" cy="9" r="2.6"/><path d="M16.5 15.2c2.2.3 3.6 1.9 4 4.3"/></svg></span>
-        <b>Panitia</b><small>Kesempatan bergabung masih terbuka</small>
+        <b>Panitia</b><small>Struktur kepanitiaan 22 Desember 2026</small>
       </button>
       <button type="button" data-goto="data">
         <span class="tile-ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></span>
@@ -628,6 +651,7 @@ footer b span{color:var(--orange)}
       </button></h3>
       <div class="collapse-body"><div class="collapse-inner">
         <ul class="update-list">
+          <li><span><b>Selasa, 22 Desember 2026 —</b> struktur kepanitiaan Pemilihan Ketua RT 001 RW 025 disusun untuk diajukan kepada Ketua RW 025 sebagai dasar pembentukan Panitia Pemilihan dan penerbitan SK. Susunan lengkapnya ada di menu Panitia.</span></li>
           <li><span><b>Minggu, 20 Desember 2026 —</b> pendaftaran pencalonan Ketua RT 001 dibuka; warga menyampaikan pencalonan beserta berkas kepada Panitia Persiapan Pemilihan.</span></li>
           <li><span><b>Selasa, 29 Desember 2026 —</b> panitia mempublikasikan daftar calon sementara (H-2 penutupan), sekaligus pengingat penutupan pencalonan.</span></li>
           <li><span><b>Kamis, 31 Desember 2026 —</b> penutupan pencalonan Ketua RT 001.</span></li>
@@ -1074,8 +1098,37 @@ footer b span{color:var(--orange)}
   <section class="panel" id="panel-panitia" aria-label="Panitia Pemilihan">
     <div class="panel-head">
       <h2>Panitia Pemilihan</h2>
-      <p>Panitia saat ini masih bersifat Panitia Persiapan Pemilihan, dan kesempatan bergabung masih terbuka bagi warga.</p>
+      <p>Struktur kepanitiaan disusun pada 22 Desember 2026 untuk diajukan kepada Ketua RW 025. Selama SK Panitia belum terbit, panitia masih bersifat Panitia Persiapan Pemilihan.</p>
     </div>
+
+    <section class="white-card struktur-card" aria-label="Struktur kepanitiaan Pemilihan Ketua RT 001 RW 025">
+      <span class="micro">Struktur Kepanitiaan · 22 Desember 2026</span>
+      <h3>Struktur Panitia Pemilihan Ketua RT 001 RW 025</h3>
+      <p>Susunan berikut diajukan kepada Ketua RW 025 sebagai dasar pembentukan Panitia Pemilihan dan penerbitan SK Panitia.</p>
+      <div class="inti-grid">
+        <div class="inti-item ketua"><span class="role">Ketua</span><span class="name">Bapak Fadil</span></div>
+        <div class="inti-item"><span class="role">Wakil Ketua</span><span class="name">Bapak Hasan</span></div>
+        <div class="inti-item"><span class="role">Sekretaris</span><span class="name">Bapak Zulfikar Abbas Adam</span></div>
+        <div class="inti-item"><span class="role">Bendahara</span><span class="name">Bapak R. Imam</span></div>
+      </div>
+      <h4 class="seksi-head">Seksi-seksi</h4>
+      <div class="seksi-grid">
+        <div class="seksi-item"><span class="role">Seksi Pendaftaran</span>
+          <ul><li>Bapak Triman</li><li>Bapak Indra Rusli</li></ul></div>
+        <div class="seksi-item"><span class="role">Seksi Perlengkapan</span>
+          <ul><li>Bapak Hariyanto</li><li>Bapak Opik</li><li>Bapak Teguh Karya</li></ul></div>
+        <div class="seksi-item"><span class="role">Seksi Humas</span>
+          <ul><li>Bapak Rizal Idung</li><li>Bapak Redi</li></ul></div>
+        <div class="seksi-item"><span class="role">Seksi Keamanan</span>
+          <ul><li>Bapak Afrie Sandhoval</li><li>Bapak Agus Riyadi</li></ul></div>
+        <div class="seksi-item"><span class="role">Seksi Konsumsi</span>
+          <ul><li>Bapak Jamal</li><li>Bapak Zia</li></ul></div>
+        <div class="seksi-item"><span class="role">Seksi Dokumentasi</span>
+          <ul><li>Bapak Aris</li></ul></div>
+      </div>
+      <p class="struktur-note">SK Panitia dari Kepala Desa masih ditunggu. Pendaftaran pencalonan tetap dibuka 20–31 Desember 2026; warga menyampaikan pencalonan beserta berkasnya kepada panitia.</p>
+    </section>
+
     <section class="contact-card" style="margin-top:0;margin-bottom:18px" aria-label="Kontak Panitia Persiapan Pemilihan">
       <span class="micro">Hubungi Panitia</span>
       <h3>Kontak Panitia Persiapan Pemilihan</h3>
@@ -1088,8 +1141,8 @@ footer b span{color:var(--orange)}
         </div>
         <div class="contact-person">
           <span class="contact-avatar orange" aria-hidden="true">I</span>
-          <span class="who"><b>Bp. Indra</b><small>Panitia Persiapan Pemilihan</small><span class="num">0812 9646 9173</span></span>
-          <a class="btn-wa" href="https://wa.me/6281296469173" target="_blank" rel="noopener" aria-label="Hubungi Bp. Indra, Panitia Persiapan Pemilihan, melalui WhatsApp"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.04 2C6.56 2 2.1 6.45 2.1 11.93c0 1.75.46 3.47 1.33 4.98L2 22l5.22-1.37a9.9 9.9 0 0 0 4.82 1.23h.01c5.48 0 9.93-4.45 9.93-9.93C21.98 6.45 17.52 2 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.37c0-4.53 3.69-8.22 8.23-8.22a8.2 8.2 0 0 1 8.22 8.22c0 4.54-3.69 8.23-8.2 8.23"/></svg>WhatsApp</a>
+          <span class="who"><b>Bp. Indra</b><small>Seksi Pendaftaran</small><span class="num">0812 9646 9173</span></span>
+          <a class="btn-wa" href="https://wa.me/6281296469173" target="_blank" rel="noopener" aria-label="Hubungi Bp. Indra, Seksi Pendaftaran Panitia Pemilihan, melalui WhatsApp"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.04 2C6.56 2 2.1 6.45 2.1 11.93c0 1.75.46 3.47 1.33 4.98L2 22l5.22-1.37a9.9 9.9 0 0 0 4.82 1.23h.01c5.48 0 9.93-4.45 9.93-9.93C21.98 6.45 17.52 2 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.37c0-4.53 3.69-8.22 8.23-8.22a8.2 8.2 0 0 1 8.22 8.22c0 4.54-3.69 8.23-8.2 8.23"/></svg>WhatsApp</a>
         </div>
       </div>
       <p class="contact-note">Berkas yang diserahkan: fotokopi KTP, fotokopi KK, fotokopi ijazah terakhir, dan pas foto terbaru. Pencalonan bersifat sukarela — tidak ada saling tunjuk dan tidak ada paksaan.</p>
@@ -1098,7 +1151,7 @@ footer b span{color:var(--orange)}
     <div class="white-card join-hero">
       <h3>Bergabung Menjadi Panitia Pemilihan</h3>
       <p>Karena panitia saat ini masih bersifat <b>Panitia Persiapan Pemilihan</b>, kesempatan menjadi anggota Panitia Pemilihan Ketua RT 001 masih terbuka bagi warga RT 001 RW 025.</p>
-      <p>Warga yang berminat turut membantu penyelenggaraan pemilihan dipersilakan menyampaikan kesediaannya kepada Panitia Persiapan Pemilihan, termasuk untuk melengkapi perwakilan gang yang masih dibutuhkan.</p>
+      <p>Warga yang berminat turut membantu penyelenggaraan pemilihan dipersilakan menyampaikan kesediaannya kepada Panitia Persiapan Pemilihan.</p>
     </div>
 
     <section class="collapse" aria-label="Urutan fokus kita" style="margin-top:18px">

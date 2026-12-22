@@ -1,0 +1,32 @@
+{
+  "name": "ARSIP RT 001 — Timeline Pemilihan Ketua RT 001 RW 025",
+  "short_name": "ARSIP RT 001",
+  "description": "Arsip warga, rapi dalam satu layar. Timeline pemilihan Ketua RT 001 RW 025, dokumen, syarat calon, dan struktur panitia.",
+  "lang": "id",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#e8eef7",
+  "theme_color": "#e8eef7",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

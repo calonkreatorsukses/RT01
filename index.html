@@ -549,6 +549,73 @@ footer b span{color:var(--orange)}
 </style>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script><script defer src="/_vercel/insights/script.js"></script>
 
+
+<style id="ringkasan-simple">
+/* Ringkasan lebih simple + tombol shimmer glowing (25 Des 2026) */
+#panel-ringkasan .hero{background:#fff;color:var(--navy);border:1px solid var(--line);border-radius:20px;box-shadow:none;padding:24px 20px 22px}
+#panel-ringkasan .hero::after{display:none}
+#panel-ringkasan .hero-logo{width:80px;height:80px;border-radius:18px;border:1px solid var(--line);box-shadow:none;margin-bottom:16px}
+#panel-ringkasan .hero-logo img{width:66px;height:66px}
+#panel-ringkasan .eyebrow{color:var(--orange);font-size:13px;letter-spacing:.08em;text-transform:uppercase;font-weight:800}
+#panel-ringkasan .hero h2{font-size:30px;line-height:1.15;margin:10px 0 8px}
+#panel-ringkasan .hero .phase-line{color:var(--slate);font-size:15.5px;line-height:1.6}
+#panel-ringkasan .hero .phase-line b{color:var(--navy)}
+#panel-ringkasan .cd-panel{margin-top:20px;background:#f4f8fe;border:1px solid var(--line);border-radius:18px;padding:18px 16px}
+#panel-ringkasan .cd-panel h3{font-size:18px;color:var(--navy);margin-bottom:14px}
+#panel-ringkasan .cd-panel h3 svg{color:var(--orange)}
+#panel-ringkasan .cd-tile{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 4px 11px}
+#panel-ringkasan .cd-tile b{color:var(--navy);font-size:28px}
+#panel-ringkasan .cd-tile span{color:var(--slate)}
+#panel-ringkasan .cd-tile.sec{background:var(--orange-soft);border-color:#ffd9b3;box-shadow:none}
+#panel-ringkasan .cd-tile.sec b{color:#d95f00}
+#panel-ringkasan .cd-target{color:var(--slate);font-size:14.5px;line-height:1.6}
+#panel-ringkasan .cd-target b{color:var(--navy)}
+#panel-ringkasan .btn-glass{background:#fff;border:1.5px solid var(--blue);color:var(--blue)}
+#panel-ringkasan .phase-cards{gap:10px;margin-top:16px}
+#panel-ringkasan .phase-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:none}
+#panel-ringkasan .phase-card .micro{color:var(--slate)}
+#panel-ringkasan .phase-card b{color:var(--navy);font-size:21px}
+#panel-ringkasan .phase-card small{color:var(--slate)}
+#panel-ringkasan .phase-card.now{background:var(--orange-soft);border-color:#ffb35c;box-shadow:none}
+#panel-ringkasan .phase-card.now .micro{color:#d95f00}
+#panel-ringkasan .contact-card,#panel-ringkasan .event,#panel-ringkasan .stat,#panel-ringkasan .quick button,#panel-ringkasan .collapse{box-shadow:none;border-radius:18px}
+#panel-ringkasan .contact-card{margin-top:18px;padding:22px 20px}
+#panel-ringkasan .event{margin-top:18px;background:#fff;border:1px solid var(--line);color:var(--navy);padding:20px}
+#panel-ringkasan .event-badge{background:var(--orange-soft);color:#b44e00}
+#panel-ringkasan .event h2{color:var(--navy);font-size:27px;margin-top:14px}
+#panel-ringkasan .event .place{color:#d95f00;font-size:16px}
+#panel-ringkasan .event .desc{color:var(--slate);font-size:15.5px}
+#panel-ringkasan .event-steps li{background:#f4f8fe;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+#panel-ringkasan .event-steps .n{background:var(--navy);color:#fff;width:34px;height:34px;font-size:15px}
+#panel-ringkasan .event-steps b{color:var(--navy)}
+#panel-ringkasan .event-steps small{color:var(--slate)}
+#panel-ringkasan .event-cta p{color:var(--slate)}
+#panel-ringkasan .event-foot{color:var(--slate);border-top:1px solid var(--line)}
+#panel-ringkasan .event-foot b{color:var(--navy)}
+#panel-ringkasan .poster-btn{color:var(--slate)}
+#panel-ringkasan .poster-btn img{border:1px solid var(--line);border-radius:14px}
+#panel-ringkasan .poster-btn span{color:var(--slate)}
+#panel-ringkasan .meta-pills span{background:#f4f8fe;border:1px solid var(--line);color:var(--navy)}
+#panel-ringkasan .meta-pills span.hot{background:var(--orange-soft);border-color:#ffb35c;color:#b44e00}
+#panel-ringkasan .stats{margin-top:18px;gap:10px}
+#panel-ringkasan .stat{padding:16px 10px}
+#panel-ringkasan .stat b{font-size:24px}
+#panel-ringkasan .quick{margin-top:12px;gap:10px}
+#panel-ringkasan .quick button{min-height:0;padding:16px 14px}
+#panel-ringkasan .collapse{margin-top:12px}
+/* Shimmer glowing: semua tombol di Ringkasan */
+#panel-ringkasan button,#panel-ringkasan a.btn-wa{position:relative;overflow:hidden;isolation:isolate;animation:rtGlow 2.8s ease-in-out infinite}
+#panel-ringkasan button::after,#panel-ringkasan a.btn-wa::after{content:"";position:absolute;top:0;bottom:0;left:0;width:55%;pointer-events:none;z-index:2;background:linear-gradient(105deg,transparent 0%,rgba(255,255,255,.55) 50%,transparent 100%);transform:translateX(-180%) skewX(-18deg);animation:rtShimmer 2.8s ease-in-out infinite}
+#panel-ringkasan .quick button::after,#panel-ringkasan .collapse-toggle::after{background:linear-gradient(105deg,transparent 0%,rgba(255,150,40,.28) 50%,transparent 100%)}
+#panel-ringkasan .poster-btn::after{background:linear-gradient(105deg,transparent 0%,rgba(255,255,255,.35) 50%,transparent 100%)}
+#panel-ringkasan .collapse-toggle{border-radius:18px}
+@keyframes rtShimmer{0%{transform:translateX(-180%) skewX(-18deg)}45%,100%{transform:translateX(320%) skewX(-18deg)}}
+@keyframes rtGlow{0%,100%{box-shadow:0 0 0 rgba(255,122,0,0)}50%{box-shadow:0 0 16px 2px rgba(255,122,0,.38)}}
+@media (prefers-reduced-motion:reduce){
+#panel-ringkasan button,#panel-ringkasan a.btn-wa{animation:none}
+#panel-ringkasan button::after,#panel-ringkasan a.btn-wa::after{display:none;animation:none}
+}
+</style>
 </head>
 <body>
 <div id="rt-splash" role="status" aria-label="Memuat Arsip RT 001">

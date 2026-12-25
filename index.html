@@ -603,17 +603,14 @@ footer b span{color:var(--orange)}
 #panel-ringkasan .quick{margin-top:12px;gap:10px}
 #panel-ringkasan .quick button{min-height:0;padding:16px 14px}
 #panel-ringkasan .collapse{margin-top:12px}
-/* Shimmer glowing: semua tombol di Ringkasan */
-#panel-ringkasan button,#panel-ringkasan a.btn-wa{position:relative;overflow:hidden;isolation:isolate;animation:rtGlow 2.8s ease-in-out infinite}
-#panel-ringkasan button::after,#panel-ringkasan a.btn-wa::after{content:"";position:absolute;top:0;bottom:0;left:0;width:55%;pointer-events:none;z-index:2;background:linear-gradient(105deg,transparent 0%,rgba(255,255,255,.55) 50%,transparent 100%);transform:translateX(-180%) skewX(-18deg);animation:rtShimmer 2.8s ease-in-out infinite}
-#panel-ringkasan .quick button::after,#panel-ringkasan .collapse-toggle::after{background:linear-gradient(105deg,transparent 0%,rgba(255,150,40,.28) 50%,transparent 100%)}
-#panel-ringkasan .poster-btn::after{background:linear-gradient(105deg,transparent 0%,rgba(255,255,255,.35) 50%,transparent 100%)}
+/* Shimmer tenang: hanya CTA utama Ringkasan (25 Des 2026, revisi "terlalu banyak yg gerak") */
+#panel-ringkasan .btn-orange,#panel-ringkasan a.btn-wa{position:relative;overflow:hidden;isolation:isolate;box-shadow:0 0 12px 1px rgba(255,122,0,.22)}
+#panel-ringkasan .btn-orange::after,#panel-ringkasan a.btn-wa::after{content:"";position:absolute;top:0;bottom:0;left:0;width:45%;pointer-events:none;z-index:2;background:linear-gradient(105deg,transparent 0%,rgba(255,255,255,.38) 50%,transparent 100%);transform:translateX(-220%) skewX(-18deg);animation:rtShimmerTenang 6s ease-in-out infinite}
+#panel-ringkasan a.btn-wa::after{animation-delay:3s}
 #panel-ringkasan .collapse-toggle{border-radius:18px}
-@keyframes rtShimmer{0%{transform:translateX(-180%) skewX(-18deg)}45%,100%{transform:translateX(320%) skewX(-18deg)}}
-@keyframes rtGlow{0%,100%{box-shadow:0 0 0 rgba(255,122,0,0)}50%{box-shadow:0 0 16px 2px rgba(255,122,0,.38)}}
+@keyframes rtShimmerTenang{0%,55%{transform:translateX(-220%) skewX(-18deg)}85%,100%{transform:translateX(340%) skewX(-18deg)}}
 @media (prefers-reduced-motion:reduce){
-#panel-ringkasan button,#panel-ringkasan a.btn-wa{animation:none}
-#panel-ringkasan button::after,#panel-ringkasan a.btn-wa::after{display:none;animation:none}
+#panel-ringkasan .btn-orange::after,#panel-ringkasan a.btn-wa::after{display:none;animation:none}
 }
 </style>
 </head>

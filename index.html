@@ -648,9 +648,22 @@ html,body{overflow-x:clip}
 #panel-timeline .phase-title{font-size:18px}
 #panel-timeline .panel-head p{max-width:100%}
 @media (max-width:560px){
-  #panel-timeline .phase-head-wrap{margin-left:56px}
+  #panel-timeline .phase-head-wrap{margin-left:48px}
   #panel-timeline .phase-head{padding:13px 15px}
   #panel-timeline .phase-title{font-size:16.5px}
+}
+/* Tanpa nomor tahapan: penanda kecil bersih di garis, centang kecil untuk yang selesai */
+#panel-timeline .step{padding-left:64px}
+#panel-timeline .phase-head-wrap{margin-left:64px}
+#panel-timeline .dot{left:19px;top:16px;width:20px;height:20px;border-width:3px;font-size:0;color:transparent}
+#panel-timeline .step.done .dot{font-size:11px;line-height:1;color:#fff}
+#panel-timeline .step.progress .dot{background:var(--orange);border-color:var(--orange)}
+#panel-timeline .step.active .dot{box-shadow:0 0 0 5px #dbe9ff}
+#panel-timeline .step.progress.active .dot{box-shadow:0 0 0 5px #ffe3c4}
+@media (max-width:560px){
+  #panel-timeline .step{padding-left:48px}
+  #panel-timeline .phase-head-wrap{margin-left:48px}
+  #panel-timeline .dot{left:11px;top:14px}
 }
 </style>
 

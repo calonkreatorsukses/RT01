@@ -639,46 +639,21 @@ footer b span{color:var(--orange)}
   #panel-timeline .phase-body,#panel-timeline .phase-chev{transition:none}
 }
 </style>
-<style id="timeline-simple">
-/* Timeline sederhana untuk warga — satu kolom, tenang, tanpa elemen ganda */
+<style id="timeline-asli">
+/* Timeline gaya asli + drop-down fase sederhana: tanpa nomor dobel */
 html,body{overflow-x:clip}
-#panel-timeline .panel-head{margin:2px 2px 16px}
-#panel-timeline .panel-head h2{font-size:26px}
-#panel-timeline .panel-head p{margin-top:6px;font-size:15.5px;line-height:1.55;max-width:100%}
-#panel-timeline .scroll-hint{display:none}
-#panel-timeline .timeline{margin-top:6px}
-#panel-timeline .track,#panel-timeline .fill,#panel-timeline .traveler,
-#panel-timeline .phase-dot,#panel-timeline .step .dot,#panel-timeline .here{display:none!important}
-#panel-timeline .phase{margin:0 0 12px}
-#panel-timeline .phase-head-wrap{margin:0}
-#panel-timeline .phase-head{min-height:64px;padding:14px 16px;border-radius:16px;box-shadow:none;max-width:100%}
-#panel-timeline .phase.open .phase-head{border-color:var(--orange);background:#fff8f1}
-#panel-timeline .phase-title{font-size:17px;line-height:1.35;overflow-wrap:break-word}
-#panel-timeline .phase-meta{font-size:13px;margin-top:2px}
-#panel-timeline .phase-chip{margin-top:7px;font-size:11.5px;padding:4px 10px}
-#panel-timeline .phase-inner{margin:2px 2px 4px 12px;border-left:2px solid var(--line);padding:6px 0 2px 16px}
-#panel-timeline .step{opacity:1;transform:none;transition:none;padding:12px 0 14px}
-#panel-timeline .step+.step{border-top:1px solid #edf1f8}
-#panel-timeline .step .card{background:transparent;border:0;border-radius:0;box-shadow:none;padding:0}
-#panel-timeline .step.current .card{border-left:3px solid var(--orange);padding-left:12px;margin-left:-16px}
-#panel-timeline .step.current .card::before{content:"Sekarang";display:inline-block;background:var(--orange);color:#fff;font-size:11px;font-weight:800;letter-spacing:.04em;padding:3px 9px;border-radius:999px;margin-bottom:7px}
-#panel-timeline .step .date{font-size:13px;font-weight:700;color:var(--slate);margin:0 0 3px;display:block}
-#panel-timeline .step .date .chip{display:none}
-#panel-timeline .step .card h2{font-size:17px;line-height:1.4;margin:0 0 4px;overflow-wrap:break-word}
-#panel-timeline .step .card p{font-size:15px;line-height:1.6;color:#3d4c72;margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-#panel-timeline .step .card p~p,#panel-timeline .step .card ul,#panel-timeline .step .card figure,
-#panel-timeline .step .card .focus-steps,#panel-timeline .step .card .note{display:none!important}
-#panel-timeline .docs{margin-top:9px}
-#panel-timeline .docs h3{display:none}
-#panel-timeline .doc{display:inline-flex;align-items:center;gap:7px;width:auto;max-width:100%;padding:8px 13px;border:1.5px solid var(--line);border-radius:999px;background:#fff;text-decoration:none;margin:0 6px 6px 0}
-#panel-timeline .doc .ic{display:none}
-#panel-timeline .doc .t b{font-size:13px;font-weight:700}
-#panel-timeline .doc .go{font-size:13px;font-weight:800;color:#c85e00;white-space:nowrap}
-@media (max-width:480px){
-  #panel-timeline .phase-head{flex-wrap:nowrap;padding:14px 15px}
+#panel-timeline .phase-dot{display:none}
+#panel-timeline .phase-head-wrap{margin:0 0 14px 78px}
+#panel-timeline .phase-head{min-height:64px;padding:14px 18px}
+#panel-timeline .phase-title{font-size:18px}
+#panel-timeline .panel-head p{max-width:100%}
+@media (max-width:560px){
+  #panel-timeline .phase-head-wrap{margin-left:56px}
+  #panel-timeline .phase-head{padding:13px 15px}
   #panel-timeline .phase-title{font-size:16.5px}
 }
 </style>
+
 </head>
 <body>
 <div id="rt-splash" role="status" aria-label="Memuat Arsip RT 001">

@@ -1971,5 +1971,82 @@ html,body{overflow-x:clip}
   });
 })();
 </script>
+
+<style id="preview-dokumen">
+#doc-preview{position:fixed;inset:0;z-index:10000;display:none;flex-direction:column;background:#0f1f3d}
+#doc-preview.open{display:flex}
+#doc-preview .dp-head{display:flex;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top)) 12px 10px;background:#13294f;color:#fff}
+#doc-preview .dp-title{flex:1;min-width:0;font:700 16px/1.3 system-ui,sans-serif;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#doc-preview .dp-drive{flex:none;color:#ffd9a8;font:600 13px system-ui,sans-serif;text-decoration:none;padding:10px 6px}
+#doc-preview .dp-close{flex:none;width:48px;height:48px;border:0;border-radius:14px;background:#f97316;color:#fff;font-size:26px;line-height:1;cursor:pointer}
+#doc-preview .dp-body{flex:1;position:relative;background:#e8eef7}
+#doc-preview iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#fff}
+#doc-preview .dp-loading{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#334155;font:600 15px system-ui,sans-serif;pointer-events:none}
+body.dp-lock{overflow:hidden}
+</style>
+<div id="doc-preview" role="dialog" aria-modal="true" aria-label="Pratinjau dokumen">
+  <div class="dp-head">
+    <div class="dp-title" id="dp-title">Dokumen</div>
+    <a class="dp-drive" id="dp-drive" href="#" target="_blank" rel="noopener">Buka di Drive</a>
+    <button class="dp-close" id="dp-close" type="button" aria-label="Tutup pratinjau">&times;</button>
+  </div>
+  <div class="dp-body">
+    <div class="dp-loading" id="dp-loading">Memuat dokumen&hellip;</div>
+    <iframe id="dp-frame" title="Pratinjau dokumen" allow="autoplay"></iframe>
+  </div>
+</div>
+<script>
+/* Preview dokumen di dalam situs: klik tautan Drive membuka modal embed, tidak pindah ke Drive */
+(function(){
+  var TITLES={
+    "10HDUsK6GK4NZ87MIqR12sNTUo2tsSrjn":"Notulen Rapat RT 001 (versi 1 lembar)",
+    "1bJ1ABC81PMe30z1WHU_j5_z1s5MIbV7u":"Surat Pengunduran Diri (ditandatangani)",
+    "1K4zW8Ob_H0s-gv0fNp8xyyfXwfcMjN54":"Notulen Rapat Panitia — 12 Desember 2026",
+    "12ZwW3DVsjWqQMXnEJMrKTN-YUFG68xVr":"Notulen Rapat Panitia — 19 Desember 2026",
+    "1xsDENUIc8twihohWXVv6sm_6tWdBp6kF":"Draf Berita Acara Pertanggungjawaban"
+  };
+  var modal=document.getElementById('doc-preview'),
+      frame=document.getElementById('dp-frame'),
+      title=document.getElementById('dp-title'),
+      drive=document.getElementById('dp-drive'),
+      loading=document.getElementById('dp-loading'),
+      closeBtn=document.getElementById('dp-close'),
+      lastFocus=null;
+  function embedUrl(href){
+    var m=href.match(/drive\.google\.com\/file\/d\/([\w-]+)/);
+    if(m) return {src:'https://drive.google.com/file/d/'+m[1]+'/preview',id:m[1]};
+    m=href.match(/docs\.google\.com\/(document|spreadsheets|presentation)\/d\/([\w-]+)/);
+    if(m) return {src:'https://docs.google.com/'+m[1]+'/d/'+m[2]+'/preview',id:m[2]};
+    if(/\.pdf($|[?#])/i.test(href)) return {src:href,id:null};
+    return null;
+  }
+  function open(href){
+    var e=embedUrl(href); if(!e) return false;
+    lastFocus=document.activeElement;
+    title.textContent=(e.id&&TITLES[e.id])||'Dokumen';
+    drive.href=href;
+    loading.style.display='flex';
+    frame.src=e.src;
+    modal.classList.add('open');
+    document.body.classList.add('dp-lock');
+    closeBtn.focus();
+    return true;
+  }
+  function close(){
+    modal.classList.remove('open');
+    document.body.classList.remove('dp-lock');
+    frame.src='about:blank';
+    if(lastFocus&&lastFocus.focus) lastFocus.focus();
+  }
+  frame.addEventListener('load',function(){ if(modal.classList.contains('open')) loading.style.display='none'; });
+  closeBtn.addEventListener('click',close);
+  document.addEventListener('keydown',function(ev){ if(ev.key==='Escape'&&modal.classList.contains('open')) close(); });
+  document.addEventListener('click',function(ev){
+    var a=ev.target.closest?ev.target.closest('a[href]'):null;
+    if(!a||a.id==='dp-drive') return;
+    if(open(a.href)) ev.preventDefault();
+  });
+})();
+</script>
 </body>
 </html>
